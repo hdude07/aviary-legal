@@ -25,6 +25,7 @@ expected near you and to flag unusual sightings. You can decline and still play.
 
 - [Privacy Policy](./privacy/)
 - [Terms of Use](./terms/)
+- [Delete your account and data](./delete/)
 
 ---
 
