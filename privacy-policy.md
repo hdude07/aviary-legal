@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # The Aviary — Privacy Policy
 
-_Last updated: November 24, 2026_
+_Last updated: December 6, 2026_
 
 The Aviary is a game about discovering the birds around you by their sound. This policy explains, in
 plain language, what the app does with your microphone and your data. It reflects how the app
@@ -39,6 +39,12 @@ gives us (see below).
   see your birds by place. To show a place name such as "Davie, FL", the app sends that location to your
   phone maker's place-name service (Apple on iPhone). The location and place name are stored in your
   **private save**. Other players can't see them.
+- **Satellite map (iPhone).** On your own bird-places map you can switch to a satellite view, which is
+  provided by Apple Maps. To draw it, your phone asks Apple for the map of the area you are looking at, so
+  Apple receives which area of the map is on screen. The dots are drawn by the app on your phone. The app
+  does not send Apple your forest name or your recordings, and it does not show your live position on the
+  map. Apple handles this under its own [privacy policy](https://www.apple.com/legal/privacy/). If you
+  never switch to Satellite, nothing is sent to Apple for this.
 - To label how common or rare a bird is near you, and to list the birds expected near you (the Birdex's
   "Near you" list and Pip's daily birds to listen for), the app looks up public **eBird checklist data from GBIF.org**.
   Only an approximate area (the centre of a grid cell about 25 km across) and the current month are sent; the
