@@ -1,0 +1,46 @@
+{
+ "about": "Pip's research papers for The Aviary: five recent ornithology papers a week, newest week first. Each summary is written from the paper's abstract or its publisher's press release; the link goes to the paper. No paper appears in two weeks.",
+ "updated": "2026-12-23",
+ "weeks": [
+  {
+   "from": "2026-12-21",
+   "papers": [
+    {
+     "j": "Nature Climate Change",
+     "d": "1 Dec 2026",
+     "t": "Demographic filtering shapes phenological change in a migratory bird",
+     "s": "Between 1996 and 2019, American Redstarts wintering in Jamaica began leaving about 5 days earlier in spring, but did not arrive any earlier up north. Drier winters kill more of the far-north breeders, which leave late, and that change in who survives explains about 59% of the shift.",
+     "u": "https://doi.org/10.1038/s41558-026-02816-5"
+    },
+    {
+     "j": "PNAS",
+     "d": "Dec 2026",
+     "t": "Multicontinental distribution of an enigmatic avialan clade increases known richness and ecological breadth of Late Cretaceous birds",
+     "s": "Bones from Alberta and Montana belong to Palintropiformes, a lost group of ground-living birds from the age of dinosaurs. They weighed from about 355 g to 4.4 kg, some may have flown poorly, and none survived the extinction 66 million years ago.",
+     "u": "https://doi.org/10.1073/pnas.2620142123"
+    },
+    {
+     "j": "Ornithology",
+     "d": "8 Dec 2026",
+     "t": "Genomic and vocal data reveal multiple species in the Tyrannus caudifasciatus (Loggerhead Kingbird) complex",
+     "s": "Genes, songs and body measurements suggest this Caribbean kingbird is several species. The authors recommend making the Bahamas, Grand Cayman, Hispaniola, Jamaica and Puerto Rico birds species of their own.",
+     "u": "https://doi.org/10.1093/ornithology/ukag068"
+    },
+    {
+     "j": "Ibis",
+     "d": "17 Dec 2026",
+     "t": "Non-vocal sound production in birds – a review of bill-clapping behaviour",
+     "s": "Snapping the bill to make a sound turns up in 47 of the 203 bird families the authors checked. Families with heavier males and longer bills are more likely to have a bill-clapper.",
+     "u": "https://doi.org/10.1111/ibi.70176"
+    },
+    {
+     "j": "Journal of Avian Biology",
+     "d": "Nov 2026",
+     "t": "Combining passive acoustic monitoring with BirdNET-based classification outperforms observer-based monitoring",
+     "s": "In 20 Michigan woodlands, a week of recordings checked with BirdNET found more than twice as many species as two 1-hour walking surveys.",
+     "u": "https://doi.org/10.1002/jav.03734"
+    }
+   ]
+  }
+ ]
+}
