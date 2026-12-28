@@ -1,7 +1,47 @@
 {
  "about": "Pip's research papers for The Aviary: five recent ornithology papers a week, newest week first. Each summary is written from the paper's abstract or its publisher's press release; the link goes to the paper. No paper appears in two weeks.",
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "weeks": [
+  {
+   "from": "2026-12-28",
+   "papers": [
+    {
+     "j": "Ibis",
+     "d": "25 Dec 2026",
+     "t": "Variation in non-breeding season strategy drives differences in behaviour and energy expenditure of Red-throated Divers",
+     "s": "Tiny data loggers followed Red-throated Loons (called divers in Europe) from Finland, Iceland and Scotland from mid-August to mid-December. Daily energy use rose through the season for the Finnish and Icelandic birds but fell for the Scottish ones, and the Icelandic birds used the most.",
+     "u": "https://doi.org/10.1111/ibi.70174"
+    },
+    {
+     "j": "Ornithological Applications",
+     "d": "21 Dec 2026",
+     "t": "Spring hunting unlikely to limit availability of fertile male Meleagris gallopavo (Wild Turkey)",
+     "s": "Researchers examined 954 male Wild Turkeys taken by hunters in Alabama in 2022 and 2023. More than 99% of adult males were fertile, against 29% of young males, and hunting style made no difference, so spring hunting is unlikely to leave hens short of fertile mates.",
+     "u": "https://doi.org/10.1093/ornithapp/duag109"
+    },
+    {
+     "j": "PNAS",
+     "d": "21 Dec 2026",
+     "t": "Kea parrots and bottlenose dolphins show contextual flexibility in play-associated calls, while chimpanzees show contextual specificity",
+     "s": "Kea, New Zealand's mountain parrots, give a warbling call when they play. Wild Kea also warbled about four times as often in sunny weather as under cloud, even when not playing, which suggests the call signals a good mood in general.",
+     "u": "https://doi.org/10.1073/pnas.2521805123"
+    },
+    {
+     "j": "Journal of Animal Ecology",
+     "d": "20 Dec 2026",
+     "t": "Nest prospecting relates to sex-specific mating system dynamics in a cavity-nesting songbird",
+     "s": "Tag readers on Prothonotary Warbler nest boxes logged birds visiting boxes other than their own over 4 years. Males whose mates had chicks by another male were more likely to look around, and birds whose nests failed checked more boxes in the week afterward.",
+     "u": "https://doi.org/10.1111/1365-2656.70432"
+    },
+    {
+     "j": "Ecology Letters",
+     "d": "7 Dec 2026",
+     "t": "Promiscuity Advances the Dawn Chorus of Birds",
+     "s": "A comparison of 78 songbird species found that males start singing earlier where mating outside the pair is common: on average 40 minutes before species where it is rare or absent. Females seem to seek these matings in the half-light before dawn.",
+     "u": "https://doi.org/10.1111/ele.70498"
+    }
+   ]
+  },
   {
    "from": "2026-12-21",
    "papers": [
