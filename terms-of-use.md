@@ -5,7 +5,7 @@ permalink: /terms/
 
 # The Aviary — Terms of Use
 
-_Last updated: August 30, 2026_
+_Last updated: December 28, 2026_
 
 Please read these terms before using The Aviary. By tapping "Agree & continue" in the app, or by
 using the app, you agree to these terms.
@@ -33,6 +33,13 @@ responsible for how and where you record.
 The app creates an anonymous account so your progress can sync. You are responsible for activity
 under your account. Don't misuse the social features (globe, friends, trading) — no harassment,
 impersonation, or abusive forest names or content.
+
+## Rocks
+
+Rocks are an item inside the game. They can only be used in the app and have no cash value. Rocks bought
+on our website go to the forest name entered at the time, so please check it before you pay. If you are
+under 18, ask a parent or guardian first. For help or a refund on a website purchase, email us. Purchases
+made in the iPhone app are handled by Apple, including refunds.
 
 ## Acceptable use
 

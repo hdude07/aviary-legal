@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rocks for My Aviary Forest</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Buy rocks for your forest in My Aviary Forest.">
+<style>
+  :root { --cream:#FFF7E6; --card:#FBEDD2; --bark:#6B4630; --soft:#8a6a54; --line:rgba(122,82,56,.25); --leaf:#3F7A3C; --leafdark:#2f5f2d; --red:#B23222; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--cream); color:var(--bark); font:17px/1.5 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:520px; margin:0 auto; padding:32px 20px 56px; }
+  h1 { font-size:29px; line-height:1.2; margin:0 0 6px; text-wrap:balance; }
+  p { margin:0 0 14px; } .soft { color:var(--soft); }
+  section { background:var(--card); border-radius:18px; padding:18px; margin-top:18px; }
+  h2 { font-size:18px; margin:0 0 10px; }
+  form { display:flex; gap:8px; }
+  input { flex:1; min-width:0; font:inherit; color:inherit; background:#fffdf8; border:2px solid var(--line); border-radius:12px; padding:11px 12px; }
+  button { font:inherit; font-weight:700; color:#fff; background:var(--leaf); border:0; border-radius:12px; padding:12px 18px; cursor:pointer; }
+  button:hover { background:var(--leafdark); } button:disabled { opacity:.45; cursor:default; }
+  :focus-visible { outline:3px solid #E9A93A; outline-offset:2px; }
+  #say { min-height:1.5em; margin:10px 0 0; font-weight:600; } #say.bad { color:var(--red); } #say.good { color:var(--leafdark); }
+  .packs { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .packs button { padding:14px 8px; display:block; } .packs b { display:block; font-size:20px; font-variant-numeric:tabular-nums; } .packs span { font-weight:600; opacity:.9; }
+  small { display:block; color:var(--soft); font-size:14px; margin-top:12px; } a { color:var(--leafdark); }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <div id="thanks" hidden>
+    <h1>Thank you!</h1>
+    <p>Your payment went through. Open My Aviary Forest and your rocks will be there within a minute. If the app is already open, switch away from it and back.</p>
+    <p class="soft">Nothing after an hour? Email <a href="mailto:myaviaryforest@gmail.com">myaviaryforest@gmail.com</a> with your forest’s name and the receipt.</p>
+    <p><a href="./">Buy another pack</a></p>
+  </div>
+  <div id="shop">
+    <h1>Rocks for your forest</h1>
+    <p>Rocks open new habitats and buy decorations in My Aviary Forest. Identifying birds is always free.</p>
+    <section>
+      <h2><label for="name">1. Your forest’s name</label></h2>
+      <form id="find">
+        <input id="name" maxlength="60" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="As it appears in the app" required>
+        <button id="check">Check</button>
+      </form>
+      <p id="say" role="status"></p>
+    </section>
+    <section>
+      <h2>2. Pick a pack</h2>
+      <div class="packs" id="packs"></div>
+      <small id="closed" hidden>The shop isn’t open yet. Please check back soon.</small>
+      <small>Prices are in US dollars; tax may be added at checkout. You pay on Stripe’s secure page. This page never sees your card.</small>
+    </section>
+    <small>Rocks can only be used in My Aviary Forest and have no cash value. If you’re under 18, ask a parent first. Questions or refunds: <a href="mailto:myaviaryforest@gmail.com">myaviaryforest@gmail.com</a>.</small>
+  </div>
+</main>
+<script>
+// OWNER: LINKS = the four Stripe payment links. Each link must carry metadata "pack" = the id on its line.
+const SERVER = 'https://iskhsxubvruuyxqsqxmc.supabase.co/functions/v1/rock-shop';
+const PACKS = [
+  { id: 'rocks_100', rocks: 100, usd: '$0.99', link: 'https://buy.stripe.com/9B63cu7VabOacif6NI8N200' },
+  { id: 'rocks_550', rocks: 550, usd: '$4.99', link: 'https://buy.stripe.com/3cI4gyfnC8BY5TR4FA8N203' },
+  { id: 'rocks_1200', rocks: 1200, usd: '$9.99', link: 'https://buy.stripe.com/00w00i6R68BYaa7fke8N202' },
+  { id: 'rocks_2600', rocks: 2600, usd: '$19.99', link: 'https://buy.stripe.com/7sY00iejy3hE6XVc828N201' },
+];
+const $ = (id) => document.getElementById(id);
+let forest = null; // the checked name, exactly as the game has it
+const say = (text, kind) => { $('say').textContent = text; $('say').className = kind || ''; };
+const draw = () => { for (const b of $('packs').children) b.disabled = !forest || !b.dataset.link; };
+// Stripe allows only letters, digits, - and _ in this field, so the name travels as base64url.
+const code = (s) => btoa(String.fromCharCode(...new TextEncoder().encode(s))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+for (const p of PACKS) {
+  const b = document.createElement('button');
+  b.type = 'button'; b.dataset.link = p.link; b.dataset.pack = p.id;
+  b.innerHTML = `<b>${p.rocks.toLocaleString('en-US')} rocks</b><span>${p.usd}</span>`;
+  b.onclick = () => { if (forest) location.href = p.link + '?client_reference_id=' + code(forest); };
+  $('packs').append(b);
+}
+$('closed').hidden = PACKS.some((p) => p.link);
+$('name').oninput = () => { forest = null; say(''); draw(); };
+$('find').onsubmit = async (e) => {
+  e.preventDefault();
+  const typed = $('name').value.trim();
+  if (!typed) return;
+  forest = null; draw(); $('check').disabled = true; say('Looking for your forest…');
+  try {
+    const r = await fetch(SERVER + '?forest=' + encodeURIComponent(typed));
+    const a = await r.json();
+    if (!r.ok) throw 0;
+    if ($('name').value.trim() !== typed) return; // changed while we looked
+    if (a.ok) { forest = a.name; say(`Found it. Rocks will go to “${a.name}”.`, 'good'); try { localStorage.setItem('forest', a.name); } catch {} }
+    else say('No forest has that name. Check the spelling in the app, at the top of your forest.', 'bad');
+  } catch { say('Couldn’t check just now. Please try again.', 'bad'); }
+  finally { $('check').disabled = false; draw(); }
+};
+draw();
+if (new URLSearchParams(location.search).has('thanks')) { $('thanks').hidden = false; $('shop').hidden = true; }
+else { try { const n = localStorage.getItem('forest'); if (n) { $('name').value = n; $('find').requestSubmit(); } } catch {} }
+</script>
+</body>
+</html>

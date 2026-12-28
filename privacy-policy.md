@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # The Aviary — Privacy Policy
 
-_Last updated: December 6, 2026_
+_Last updated: December 28, 2026_
 
 The Aviary is a game about discovering the birds around you by their sound. This policy explains, in
 plain language, what the app does with your microphone and your data. It reflects how the app
@@ -81,6 +81,15 @@ gives us (see below).
 - If you set up a new iPhone from a backup of your old one, your forest's save and login may be
   included in **your own iPhone or iCloud backup**. That backup is managed by Apple under your Apple
   account, not by us.
+
+## Rocks bought on our website
+
+- Rocks can also be bought on our website. The payment is handled by **Link**, a Stripe company, under
+  [Link's privacy policy](https://link.com/privacy). We never see your full card number.
+- We can see your order, including the email and billing details you give at checkout. We use them only
+  to help with your purchase and to keep our sales records.
+- Our server keeps the **forest name** you typed, the pack, the date, and a payment reference, so your
+  rocks reach the right forest. We keep this record of the sale even if you later delete your forest.
 
 ## What we do NOT collect
 
